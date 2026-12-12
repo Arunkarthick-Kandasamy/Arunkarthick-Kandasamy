@@ -1,4 +1,4 @@
-# Hi there 👋, I'm [Arunkarthick.K](https://drive.google.com/file/d/1E443a9pbHp1JWQIoFx4ejZ_ZnOyTtON_/view?usp=drive_link)  
+# Hi there 👋, I'm [Arunkarthick.K](https://arunkarthickkandasamy.vercel.app/)  
 
 ## 🚀 About Me  
 🔹 **AI/ML Developer | IoT Engineer | Hackathon Enthusiast**  
