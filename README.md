@@ -17,7 +17,7 @@
 ---
 
 ## 🚀 Current Work  
-- 🔭 **[Portfolio](#) - Coming Soon!**  
+- 🔭 **[Portfolio](https://arunkarthickkandasamy.vercel.app/) 
 - 🌱 **IoT Project:** Integrating multiple sensors for smart monitoring  
 - 🤝 Open to **collaborating** on AI, ML & IoT projects  
 - 🎯 **Hackathon-ready** – Smart India Hackathon, IIT Hackathons, and more!  
